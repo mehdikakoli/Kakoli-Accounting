@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامه حسابداری کاکلی</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: #0f0c29;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            color: #fff;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .header h1 {
+            font-size: 32px;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+        .header .subtitle {
+            font-size: 16px;
+            color: #a0a0c0;
+        }
+        .header .version {
+            display: inline-block;
+            background: rgba(167, 139, 250, 0.15);
+            border: 1px solid rgba(167, 139, 250, 0.3);
+            border-radius: 20px;
+            padding: 5px 15px;
+            font-size: 13px;
+            color: #a78bfa;
+            margin-top: 15px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 20px;
+        }
+        .card h2 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #a78bfa;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .feature-item {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .feature-item .icon { font-size: 28px; margin-bottom: 8px; }
+        .feature-item h3 { font-size: 16px; margin-bottom: 5px; }
+        .feature-item p { font-size: 12px; color: #a0a0c0; }
+        .download-btn {
+            display: block;
+            background: linear-gradient(135deg, #7c3aed, #a78bfa);
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 25px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 15px;
+            margin: 15px 0;
+            transition: 0.3s;
+        }
+        .download-btn:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 25px rgba(124, 58, 237, 0.5);
+        }
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        .info-table td {
+            padding: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+        }
+        .info-table td:first-child {
+            color: #a0a0c0;
+            width: 150px;
+        }
+        .contact {
+            text-align: center;
+            padding: 30px;
+            color: #a0a0c0;
+        }
+        .contact a {
+            color: #a78bfa;
+            text-decoration: none;
+        }
+        .warning {
+            background: rgba(243, 156, 18, 0.15);
+            border: 1px solid rgba(243, 156, 18, 0.3);
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 15px;
+            font-size: 13px;
+            color: #f39c12;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- هدر -->
+    <div class="header">
+        <h1>🏆 برنامه حسابداری کاکلی</h1>
+        <div class="subtitle">Kakoli Accounting</div>
+        <div class="version">نسخه 1.0.0 - نرم‌افزار حسابداری جامع</div>
+    </div>
+
+    <!-- معرفی -->
+    <div class="card">
+        <h2>📌 معرفی</h2>
+        <p style="line-height: 1.8; font-size: 14px;">
+            برنامه حسابداری کاکلی یک نرم‌افزار جامع و کاربرپسند برای مدیریت تمامی امور مالی و حسابداری است.
+            این نرم‌افزار با هدف ساده‌سازی فرآیندهای حسابداری، ثبت اسناد، مدیریت فاکتورها، دریافت و پرداخت،
+            حقوق و دستمزد و گزارش‌گیری طراحی شده است.
+        </p>
+    </div>
+
+    <!-- ویژگی‌ها -->
+    <div class="card">
+        <h2>✨ ویژگی‌ها</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="icon">🧾</div>
+                <h3>ثبت سند حسابداری</h3>
+                <p>سند دوطرفه با اعتبارسنجی خودکار</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🛒</div>
+                <h3>فاکتور فروش و خرید</h3>
+                <p>با سند خودکار و چاپ رسمی</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">💰</div>
+                <h3>دریافت و پرداخت</h3>
+                <p>نقدی، بانک، چک</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">👥</div>
+                <h3>مدیریت طرف حساب‌ها</h3>
+                <p>مشتریان و تأمین‌کنندگان</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">📦</div>
+                <h3>مدیریت کالاها</h3>
+                <p>با قیمت خرید و فروش</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">📊</div>
+                <h3>گزارش‌ها</h3>
+                <p>تراز، دفتر روزنامه، سود و زیان</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">📅</div>
+                <h3>سال مالی چندگانه</h3>
+                <p>بستن خودکار با سند افتتاحیه</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">💵</div>
+                <h3>حقوق و دستمزد</h3>
+                <p>با بیمه، مالیات، فیش حقوق</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🏛️</div>
+                <h3>سامانه مؤدیان</h3>
+                <p>اتصال به سامانه مؤدیان</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🔐</div>
+                <h3>مدیریت کاربران</h3>
+                <p>با سطوح دسترسی</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">📈</div>
+                <h3>نمودارهای تحلیلی</h3>
+                <p>فروش، سود، مشتریان</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🔒</div>
+                <h3>لایسنس و Trial</h3>
+                <p>۳۰ روز رایگان</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- دانلود -->
+    <div class="card">
+        <h2>⬇️ دانلود</h2>
+        <a href="https://github.com/mehdikakoli/Kakoli-Accounting/releases/download/v1.0.0/KakoliAccounting_Setup_v1.0.0.exe" class="download-btn">
+            ⬇️ دانلود نرم‌افزار (نسخه 1.0.0)
+        </a>
+        <div class="warning">
+            ⚠️ <b>توجه:</b> فایل نصب ممکن است توسط Windows SmartScreen هشدار نمایش دهد.
+            روی «اطلاعات بیشتر» و سپس «اجرا با این وجود» کلیک کنید.
+        </div>
+    </div>
+
+    <!-- نیازمندی‌ها -->
+    <div class="card">
+        <h2>🖥️ نیازمندی‌های سیستم</h2>
+        <table class="info-table">
+            <tr><td>سیستم عامل</td><td>Windows 7 یا بالاتر</td></tr>
+            <tr><td>.NET Framework</td><td>4.8 یا بالاتر</td></tr>
+            <tr><td>حافظه RAM</td><td>حداقل 2 GB</td></tr>
+            <tr><td>فضای دیسک</td><td>حداقل 100 MB</td></tr>
+        </table>
+    </div>
+
+    <!-- شروع سریع -->
+    <div class="card">
+        <h2>🚀 شروع سریع</h2>
+        <p style="font-size: 14px; line-height: 1.8;">
+            <b>نام کاربری پیش‌فرض:</b> admin<br>
+            <b>رمز عبور پیش‌فرض:</b> admin123
+        </p>
+        <p style="font-size: 14px; line-height: 1.8; margin-top: 10px;">
+            پس از اولین اجرا، دیتابیس به صورت خودکار ایجاد می‌شود.
+            <b>۳۰ روز اول</b> به صورت آزمایشی با تمام امکانات قابل استفاده است.
+        </p>
+    </div>
+
+    <!-- ارتباط -->
+    <div class="contact">
+        <h2>📧 ارتباط با توسعه‌دهنده</h2>
+        <p style="margin-top: 10px;">
+            <b>مهدی کاکلی</b><br>
+            <a href="mailto:mk.kakoli@gmail.com">mk.kakoli@gmail.com</a>
+        </p>
+        <p style="margin-top: 15px; font-size: 12px;">
+            برای دریافت کلید فعال‌سازی یا گزارش باگ با ما در تماس باشید
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
